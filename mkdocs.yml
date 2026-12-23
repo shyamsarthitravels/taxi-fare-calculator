@@ -1,0 +1,9 @@
+site_name: Taxi Fare Calculator
+site_description: A testable taxi fare calculator in Python with Haversine distance, road factor, night charges and tolls, with examples from Bhopal routes.
+repo_url: https://github.com/shyamsarthitravels/taxi-fare-calculator
+nav:
+  - Home: index.md
+  - How taxi fare is calculated: how-fare-works.md
+  - Usage: usage.md
+  - Bhopal route examples: bhopal-examples.md
+  - FAQ: faq.md
